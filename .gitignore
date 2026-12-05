@@ -1,0 +1,14 @@
+# The local Unity project stays intact. Stage only these portfolio files.
+# The root rule also excludes generated builds, IDE files, and local secrets.
+/*
+!/.gitignore
+!/README.md
+!/Assets/
+/Assets/*
+!/Assets/Scripts.meta
+!/Assets/Scripts/
+/Assets/Scripts/*
+!/Assets/Scripts/MainMenu.cs
+!/Assets/Scripts/MainMenu.cs.meta
+!/Assets/Scripts/UIButtonSFX.cs
+!/Assets/Scripts/UIButtonSFX.cs.meta
